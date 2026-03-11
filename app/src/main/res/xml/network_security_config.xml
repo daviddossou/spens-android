@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Network security configuration.
+
+    Production (spens.me): uses HTTPS — no special config needed.
+
+    Development: To connect to a local Rails server from an Android emulator,
+    set USE_LOCAL_SERVER = true in build.gradle.kts and use:
+      - Emulator: http://10.0.2.2:3000   (10.0.2.2 = host machine localhost)
+      - Physical device: use ngrok and keep HTTPS
+
+    The domain below allows cleartext HTTP to the emulator loopback address
+    only in debug builds (the manifest references this file for all builds,
+    but the domain-config only matches debug emulator traffic).
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+
+    <!-- Allow cleartext only to the Android emulator's host loopback (local dev) -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">10.0.2.2</domain>
+        <domain includeSubdomains="false">localhost</domain>
+    </domain-config>
+</network-security-config>

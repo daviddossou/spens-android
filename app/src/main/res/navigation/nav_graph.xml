@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Navigation graph for Hotwire Native Android.
+
+    Hotwire uses deep link URIs to route URL visits to fragment destinations.
+    The path configuration (fetched from spens.me/.well-known/turbo/native-path-configuration)
+    maps URL patterns to the "uri" property, which must match the app:uri attributes below.
+
+    Destination URIs:
+      hotwire://fragment/web        → WebFragment      (full-screen, standard navigation)
+      hotwire://fragment/modal/web  → ModalWebFragment (bottom sheet dialog)
+-->
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/webFragment">
+
+    <!-- Standard full-screen web destination -->
+    <fragment
+        android:id="@+id/webFragment"
+        android:name="me.spens.app.nav.WebFragment"
+        android:label="Spens">
+        <deepLink app:uri="hotwire://fragment/web" />
+    </fragment>
+
+    <!-- Modal bottom sheet web destination -->
+    <dialog
+        android:id="@+id/modalWebFragment"
+        android:name="me.spens.app.nav.ModalWebFragment"
+        android:label="Spens">
+        <deepLink app:uri="hotwire://fragment/modal/web" />
+    </dialog>
+
+</navigation>

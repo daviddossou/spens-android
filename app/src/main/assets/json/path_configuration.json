@@ -1,0 +1,41 @@
+{
+  "rules": [
+    {
+      "patterns": [
+        "/sign_in",
+        "/sign_up",
+        "/verify"
+      ],
+      "properties": {
+        "uri": "hotwire://fragment/web/modal/sheet"
+      }
+    },
+    {
+      "patterns": [
+        ".*/new",
+        ".*/edit"
+      ],
+      "properties": {
+        "uri": "hotwire://fragment/web/modal/sheet"
+      }
+    },
+    {
+      "patterns": [
+        "/onboarding.*"
+      ],
+      "properties": {
+        "uri": "hotwire://fragment/web",
+        "pull_to_refresh_enabled": false
+      }
+    },
+    {
+      "patterns": [
+        "/.*"
+      ],
+      "properties": {
+        "uri": "hotwire://fragment/web",
+        "pull_to_refresh_enabled": true
+      }
+    }
+  ]
+}

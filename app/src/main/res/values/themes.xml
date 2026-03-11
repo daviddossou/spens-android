@@ -1,0 +1,16 @@
+<resources>
+    <!--
+        Base app theme.
+        NoActionBar → we rely entirely on the web nav bar from spens.me.
+    -->
+    <style name="Theme.Spens" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/spens_primary</item>
+        <item name="colorPrimaryDark">@color/spens_primary_dark</item>
+        <item name="colorAccent">@color/spens_primary</item>
+        <item name="android:windowBackground">@color/spens_background</item>
+        <item name="android:statusBarColor">@color/spens_background</item>
+        <item name="android:navigationBarColor">@color/spens_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>

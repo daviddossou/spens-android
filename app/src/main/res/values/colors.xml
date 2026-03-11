@@ -1,0 +1,8 @@
+<resources>
+    <color name="spens_primary">#E53E3E</color>
+    <color name="spens_primary_dark">#C53030</color>
+    <color name="spens_background">#F7F7F5</color>
+    <color name="spens_surface">#FFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
